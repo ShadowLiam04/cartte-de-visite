@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="name">Euphoria Shop</string>
+    <string name="titre">Boutique de Vetements</string>
+    <string name="numero">(+225) 0779518834</string>
+    <string name="Mail">euphoriashoponline@gmail.com</string>
+    <string name="loca">Abidjan,Cocody</string>
+</resources>
